@@ -340,6 +340,25 @@ Use these connection details:
 - User Name: `sa`
 - Password: Leave blank
 
+### Output
+# POST Request in postman 
+<img width="975" height="425" alt="image" src="https://github.com/user-attachments/assets/f1c2a55a-d56e-4e41-b39f-1acc28c16c3a" />
+
+# GET Request in postman
+<img width="860" height="560" alt="image" src="https://github.com/user-attachments/assets/4813859f-65a6-4ae0-bd13-a18ab16abc8a" />
+
+# PUT Request in postman
+<img width="744" height="410" alt="image" src="https://github.com/user-attachments/assets/2cfc54e6-7779-45b3-b424-62c0b5a0e22c" />
+
+# DELETE Request in postman
+<img width="744" height="382" alt="image" src="https://github.com/user-attachments/assets/a75df113-696b-4272-8824-83b36e21e76f" />
+
+
+# h2-console
+<img width="922" height="350" alt="image" src="https://github.com/user-attachments/assets/61542565-e681-44af-a2f3-a854de42dcc5" />
+
+
+
 ## RESULT
 
 Thus, a Spring Boot application was successfully developed to perform Create, Read, Update, and Delete (CRUD) operations on a Student entity using Spring Data JPA and Hibernate with an H2 in-memory database.
